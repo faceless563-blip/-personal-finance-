@@ -1,0 +1,21 @@
+{
+  "short_name": "Finance Luxe",
+  "name": "Finance Luxe Premium Tracker",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/color/192/000000/gold-bars.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://img.icons8.com/color/512/000000/gold-bars.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#050505",
+  "theme_color": "#D4AF37",
+  "display": "standalone",
+  "orientation": "portrait"
+}

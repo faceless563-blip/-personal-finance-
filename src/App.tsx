@@ -237,10 +237,10 @@ export default function App() {
   };
 
   return (
-    <div className="w-full min-h-screen bg-[#0a0a0a] flex items-center justify-center font-sans text-white p-4 overflow-x-hidden">
+    <div className="w-full min-h-screen bg-[#050505] md:bg-[#0a0a0a] flex items-center justify-center font-sans text-white p-0 md:p-4 overflow-x-hidden">
       
-      {/* Absolute mobile viewport chassis structure matching Immersive UI */}
-      <main className="w-[360px] h-[740px] bg-[#050505] rounded-[48px] border-[6px] border-[#1a1a1a] shadow-[0_0_80px_rgba(0,0,0,0.8)] relative overflow-hidden flex flex-col">
+      {/* Responsive mobile viewport container: seamless on mobile, elegant frame on desktop */}
+      <main className="w-full h-screen md:w-[360px] md:max-w-[360px] md:h-[740px] bg-[#050505] md:rounded-[48px] md:border-[6px] md:border-[#1a1a1a] md:shadow-[0_0_80px_rgba(0,0,0,0.8)] relative overflow-hidden flex flex-col">
         
         {/* Top ambient warm light decoration */}
         <div className="absolute top-0 left-0 w-full h-[300px] bg-gradient-to-b from-[#1a1a10] to-transparent opacity-40 pointer-events-none z-0" />
