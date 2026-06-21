@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-gold-50: #FCF9EE;
+  --color-gold-100: #F6F0D0;
+  --color-gold-200: #EBDAA1;
+  --color-gold-300: #DFC473;
+  --color-gold-400: #D4AF37; /* Premium Gold */
+  --color-gold-500: #B89326;
+  --color-gold-600: #93731B;
+  --color-gold-700: #6E5311;
+  --color-gold-800: #4B370B;
+  --color-gold-900: #291D04;
+}
+
+/* Custom gorgeous thin scrollbar to keep mobile premium aesthetic */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(26, 26, 26, 0.4);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.3);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.6);
+}
+
+/* Glassmorphism backgrounds */
+.glass-panel {
+  background: rgba(18, 18, 18, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.glass-card {
+  background: linear-gradient(135deg, rgba(28, 28, 28, 0.8) 0%, rgba(15, 15, 15, 0.95) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Subtle expensive pulse or golden reflections */
+@keyframes gold-reflection {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.shimmer-gold {
+  background: linear-gradient(90deg, rgba(212, 175, 55, 0.2) 25%, rgba(255, 230, 150, 0.6) 50%, rgba(212, 175, 55, 0.2) 75%);
+  background-size: 200% 100%;
+  animation: gold-reflection 4s infinite linear;
+}

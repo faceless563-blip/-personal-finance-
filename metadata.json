@@ -1,0 +1,6 @@
+{
+  "name": "Finance Tracker with Notion Sync",
+  "description": "A premium BDT mobile finance app to track earning, spending, savings, and custom buying goals with a live, automatic Notion database synchronizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
